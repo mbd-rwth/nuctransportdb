@@ -88,6 +88,10 @@ class TestAddDefaultConservativeValues:
         result = add_default_conservative_values("I", ["Sandstone", "Mudstone"])
         assert result["ID"].notna().all()
 
+    def test_ids_differ_between_rock_types(self):
+        result = add_default_conservative_values("I", ["Sandstone", "Mudstone"])
+        assert result["ID"].is_unique
+
     def test_empty_list_returns_empty_dataframe(self):
         result = add_default_conservative_values("I", [])
         assert result.empty

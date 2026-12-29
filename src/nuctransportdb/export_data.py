@@ -1,6 +1,7 @@
 import argparse
 import os
 import sys
+import warnings
 from importlib.resources import files
 from pathlib import Path
 import numpy as np
@@ -44,6 +45,20 @@ def load_diffusivity_data(diffusion_group):
         return yaml.safe_load(f)
 
 
+def warn_missing_data(requested, available, consequence) -> None:
+    """Warn about requested names without data.
+
+    Args:
+        requested (list): Nuclides or rock types requested by the user.
+        available (dict, set): Nuclides or rock types with data.
+        consequence (str): What is exported for the names without data.
+    """
+    missing = [str(name) for name in requested if name not in available]
+    if missing:
+        msg = f"No data found for {', '.join(missing)}. {consequence}"
+        warnings.warn(msg)
+
+
 def export_species_diffusivity_data(input_config) -> None:
 
     with open(input_config["path_to_site_yaml"], encoding="utf-8") as f:
@@ -54,11 +69,16 @@ def export_species_diffusivity_data(input_config) -> None:
     all_species_type_data = load_all_species_type_data()
     nuclides_list = input_config["nuclide_to_consider"]
 
-    selected_species_type_data = {nuclide: all_species_type_data[nuclide] for nuclide in nuclides_list}
+    warn_missing_data(nuclides_list, all_species_type_data,
+                      "The species type is left empty and the high diffusivity group is used.")
+
+    species_fields = ["source", "species_type", "element_category", "description"]
+    selected_species_type_data = {nuclide: all_species_type_data.get(nuclide, dict.fromkeys(species_fields))
+                                  for nuclide in nuclides_list}
 
     path_to_save_nuclide_species_data = input_config["path_to_save_nuclide_species_data"]
 
-    with open(os.path.join(path_to_save_nuclide_species_data, "species_type.yaml"), "w") as f:
+    with open(os.path.join(path_to_save_nuclide_species_data, "species_type.yaml"), "w", encoding="utf-8") as f:
         yaml.safe_dump(selected_species_type_data, f, sort_keys=False)
 
     slow_categories = ["alkaline_earth_metal","transition_metal","lanthanide","actinide"]
@@ -66,20 +86,16 @@ def export_species_diffusivity_data(input_config) -> None:
 
     results = {}
     for nuclide in nuclides_list:
-        info = all_species_type_data.get(nuclide)
-        if info is None:
-            results[nuclide] = load_diffusivity_data(diffusion_group="high_diffusivity")['diffusion_coefficient']
-            continue
-
-        category = (info.get("element_category") or "").lower()
+        category = (selected_species_type_data[nuclide].get("element_category") or "").lower()
 
         element = nuclide.partition("-")[0]
 
-        if category in slow_categories:
-            results[nuclide] = load_diffusivity_data(diffusion_group="low_diffusivity")['diffusion_coefficient']
-        elif element in fast_element:
+        # check the element first
+        if element in fast_element:
             results[nuclide] = load_diffusivity_data(diffusion_group="high_diffusivity")['diffusion_coefficient']
-        else: # Unclassified nuclided treated as fast per your rule
+        elif category in slow_categories:
+            results[nuclide] = load_diffusivity_data(diffusion_group="low_diffusivity")['diffusion_coefficient']
+        else: # Unclassified nuclided treated as fast group
             results[nuclide] = load_diffusivity_data(diffusion_group="high_diffusivity")['diffusion_coefficient']
 
         lognorm_dist = generate_lognorm(value=results[nuclide][0]['value'], value_std=results[nuclide][0]['value_std'], value_min=0, as_string=True)
@@ -99,19 +115,20 @@ def export_species_diffusivity_data(input_config) -> None:
         keys_to_remove = ['variable_name', 'variable_unit_str', 'variable_unit_base']
         for key in keys_to_remove:
             results[nuclide][0].pop(key, None)
-            
+
         NTD_NAMESPACE = ntd_namespace()
         results[nuclide][0]['tag']["ID"] = str(uuid.uuid5(NTD_NAMESPACE, get_entry_str(results[nuclide][0], nuclide_name=nuclide)))
 
 
     path_to_save_nuclide_water_diffusivity_data = input_config["path_to_save_nuclide_water_diffusivity_data"]
     for rock_unit in yaml_config.keys():
-        with open(os.path.join(path_to_save_nuclide_water_diffusivity_data, f"{rock_unit}.yaml"), "w") as f:
+        with open(os.path.join(path_to_save_nuclide_water_diffusivity_data, f"{rock_unit}.yaml"), "w", encoding="utf-8") as f:
             yaml.safe_dump(results, f, sort_keys=False)
 
 def export_nuclide_emitted_energy(input_config) -> None:
     all_emitted_energy = load_all_emitted_energy()
     nuclides_list = input_config["nuclide_to_consider"]
+    warn_missing_data(nuclides_list, all_emitted_energy, "The emitted energy is set to 0.")
     nuclide_emitted_energy = {}
     for nuclide in nuclides_list:
         info = all_emitted_energy.get(nuclide)
@@ -121,7 +138,7 @@ def export_nuclide_emitted_energy(input_config) -> None:
                                                 "electron": 0.0,
                                                 "photon": 0.0,
                                                 "total": 0.0,
-                                                "unit_str": "kg*m^3/s^2",
+                                                "unit_str": "kg*m^2/s^2",
                                                 "unit_base": convert_to_flow_sequence([1, 2, -2, 0, 0, 0, 0])}
             continue
         MEV_TO_JOULE = 1.602176634e-13
@@ -130,14 +147,14 @@ def export_nuclide_emitted_energy(input_config) -> None:
                                             "electron": float(info["electron"] * MEV_TO_JOULE),
                                             "photon": float(info["photon"] * MEV_TO_JOULE),
                                             "total": float(info["total"] * MEV_TO_JOULE),
-                                            "unit_str": "kg*m^3/s^2",
+                                            "unit_str": "kg*m^2/s^2",
                                             "unit_base": convert_to_flow_sequence([1, 2, -2, 0, 0, 0, 0])}
 
 
     path_to_save_nuclide_emitted_energy_data = input_config["path_to_save_nuclide_emitted_energy_data"]
 
 
-    with open(os.path.join(path_to_save_nuclide_emitted_energy_data, "emitted_energy.yaml"), "w") as f:
+    with open(os.path.join(path_to_save_nuclide_emitted_energy_data, "emitted_energy.yaml"), "w", encoding="utf-8") as f:
         yaml.safe_dump(nuclide_emitted_energy, f, sort_keys=False)
 
 
@@ -149,15 +166,20 @@ def export_sorption_data_for_site(input_config) -> None:
 
     nuclides_list = input_config["nuclide_to_consider"]
 
+    # load all sorption data for all nuclides
+    nsd = load_nuclide_sorption_data()
+    supported_rock_types = set(nsd["simplified_lithology"].explode())
+
     for rock_unit, rock_infos in yaml_config.items():
 
         tag_dict = {"simplified_lithology": rock_infos["simplified_lithology"]}
+        warn_missing_data(tag_dict["simplified_lithology"], supported_rock_types,
+                          f"{rock_unit} is merged with a sorption coefficient of 0 for rock types without data. "
+                          f"Supported rock types: {', '.join(sorted(supported_rock_types))}.")
 
         mdfnsds = []
         for nuclide in nuclides_list:
             element = nuclide.partition("-")[0]
-            # load all sorption data for all nuclides
-            nsd = load_nuclide_sorption_data()
             # filter data with simplified lithologies
             fnsd = filter_tagged_data(nsd, tag_dict)
             fnsd = fnsd[fnsd["nuclide"]==element]
@@ -270,11 +292,14 @@ def validate_config(config) -> None:
         config (dict): configuration dictionary
 
     Raises:
-        ValueError: missing required field message.
+        ValueError: missing required field message, or nuclides not given as a list.
     """
     missing = [field for field in REQUIRED_FIELDS if field not in config]
     if missing:
         msg = f"Missing required config field(s): {missing}"
+        raise ValueError(msg)
+    if not isinstance(config["nuclide_to_consider"], list):
+        msg = "nuclide_to_consider must be a list of nuclides, e.g., [I-129, Cs-135]"
         raise ValueError(msg)
 
 def build_nuclide_config(config_path, path_to_site_yaml, path_to_save_sorption_data, path_to_save_nuclide_species_data, path_to_save_nuclide_water_diffusivity_data, path_to_save_nuclide_emitted_energy_data):
@@ -316,8 +341,8 @@ def main() -> None:
             args.path_to_save_nuclide_water_diffusivity_data,
             args.path_to_save_nuclide_emitted_energy_data,
         )
-    except (FileNotFoundError, ValueError):
-        sys.exit(1)
+    except (FileNotFoundError, ValueError) as error:
+        sys.exit(f"Error: {error}")
 
     for path_key in ["path_to_save_sorption_data", "path_to_save_nuclide_water_diffusivity_data", "path_to_save_nuclide_species_data"]:
         Path(nuclide_config[path_key]).mkdir(parents=True, exist_ok=True)

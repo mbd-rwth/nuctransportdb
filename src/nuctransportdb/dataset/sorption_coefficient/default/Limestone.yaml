@@ -132,20 +132,20 @@ Cl:
 Cm:
 - type: scalar
   source: default
-  value: 3.4
-  value_min: 0.0024
+  value: 3.38
+  value_min: 0.000303
   value_max: 28.47
-  value_std: 4.14
+  value_std: 4.16
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=0.95, scale=2.16, loc=0.0024).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=0.96, scale=2.13, loc=0.000303).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 4 combined datasets with ids:
     852b3a8d-0e2f-5807-a0c6-ca1438169070,d8f0c985-18d6-596f-8e97-58cfbc8bcf52,f596b8be-f2c2-5845-b926-8bfb2c6e7fb5,fc96d6fd-65db-51df-b55d-c56670b5421d.'
   tag:
-    ID: e52d271d-676d-5b5c-953e-52a4ab75755b
+    ID: 0945ce87-ca66-5fb6-804e-d86088bf1171
 Co:
 - type: scalar
   source: default
@@ -313,87 +313,87 @@ Ni:
 - type: scalar
   source: default
   value: 0.32
-  value_min: 1.38e-06
+  value_min: 1.74e-07
   value_max: 2.84
   value_std: 0.43
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=1.02, scale=0.19, loc=1.38e-06).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=1.02, scale=0.19, loc=1.74e-07).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 4 combined datasets with ids:
     9a26520d-e134-5c55-85ec-30159ce6d09d,c54cf30b-fe83-5227-a7b0-528e2a3b0f88,d34a4cb9-22e1-5ef7-b665-bb766ae34e1c,d89508c4-23bd-562c-919e-bfaf45dd173a.'
   tag:
-    ID: 71560716-8301-5d0e-91c5-ac6952f499e3
+    ID: e187862d-1a1f-532e-9794-305567cae49a
 Np:
 - type: scalar
   source: default
   value: 0.62
-  value_min: 5.53e-06
+  value_min: 6.96e-07
   value_max: 5.7
   value_std: 0.86
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=1.04, scale=0.36, loc=5.53e-06).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=1.04, scale=0.36, loc=6.96e-07).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 7 combined datasets with ids:
     04d79195-4966-5e03-927d-925a74d1684d,57d86bd7-c45d-59a5-b926-8e53d4f24bb0,5878ccd6-38f3-5ab9-8a6c-e8030b3586a7,626742bb-2e1d-558c-bcb3-872225c507ed,6e92c6b1-8664-50f8-91fc-02438b36ddab,a0cadf94-adbc-5fec-8c1d-82732dfae945,dbe3a378-9124-525c-a590-badd46f86287.'
   tag:
-    ID: f4d8def8-94ee-5f81-9de2-c9532154bffa
+    ID: b80800ff-5abf-5239-8693-8e262e95003a
 Pa:
 - type: scalar
   source: default
   value: 0.24
-  value_min: 1.27e-05
+  value_min: 1.6e-06
   value_max: 2.84
   value_std: 0.37
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=1.27e-05).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=1.6e-06).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 4 combined datasets with ids:
     80d00866-2b2f-5f2f-877b-73a8bcd70aa9,9a420c34-d3c9-56fc-80d0-143736dbcb57,e414c555-43ef-59ce-9eb3-11132abb3414,f035b6cb-43f1-583d-9a8e-764b361e1449.'
   tag:
-    ID: d3303c4c-3df4-5ee3-8888-14df6bd7eb37
+    ID: 09f43bb9-05ab-5001-9c2a-5b2b765ebd61
 Pb:
 - type: scalar
   source: default
   value: 0.24
-  value_min: 5.53e-05
+  value_min: 6.96e-06
   value_max: 2.84
   value_std: 0.37
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=5.53e-05).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=6.96e-06).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 4 combined datasets with ids:
     3cd96efd-8adc-59f8-97ff-4ab2159af61e,9bb5d609-b8ff-59d9-9f97-ac62a0cbcdc3,cf12efee-2e3d-521d-80c0-e8054f7d844e,f029f974-6afe-569c-ade5-9531767561be.'
   tag:
-    ID: 007d5f00-d4e1-5111-9588-cc7d38a63231
+    ID: 783f9bca-2871-5a49-bd1e-14068c33f951
 Pd:
 - type: scalar
   source: default
   value: 0.24
-  value_min: 0.000116
+  value_min: 1.46e-05
   value_max: 2.84
   value_std: 0.37
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=0.000116).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=1.46e-05).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 4 combined datasets with ids:
     08d3ed18-3af0-55fc-bba8-4ac1a67edd00,21f088c2-c171-5de5-99f3-79444d3b9b57,7b7e02e2-92ce-56fe-8a8b-ee7f092676a4,ab0829b7-3e53-5d1e-985d-837203a3323a.'
   tag:
-    ID: e08b5cc2-f26e-5c73-80e7-74ecaf42a9ff
+    ID: 91df105f-bb8e-5669-a7c8-0a13af6a7b19
 Po:
 - type: scalar
   source: default
@@ -413,20 +413,20 @@ Po:
 Pu:
 - type: scalar
   source: default
-  value: 1.91
-  value_min: 2.76e-06
+  value: 1.89
+  value_min: 3.48e-07
   value_max: 28.41
-  value_std: 2.71
+  value_std: 2.78
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=1.05, scale=1.1, loc=2.76e-06).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=1.07, scale=1.06, loc=3.48e-07).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 6 combined datasets with ids:
     50c717ef-2ce7-5d90-8a3e-69e662444a21,5bd96bea-a964-589d-aaa9-2bb0fa47e2a3,8f865209-d4a2-5504-b07d-30e7d5048823,e264087e-6f3f-5100-8d9c-ef5baa0551d6,e90536f4-b8ce-530c-b424-aec733e58ae7,f666765f-8afa-5504-9f1e-7ddba1148fb6.'
   tag:
-    ID: 2e97e1e5-dcfa-5151-b9f1-cf27f0167dda
+    ID: 45b2391d-4775-55f0-962f-fb15689d5a7c
 Ra:
 - type: scalar
   source: default
@@ -498,36 +498,36 @@ Sn:
 - type: scalar
   source: default
   value: 0.24
-  value_min: 1.05e-06
+  value_min: 1.32e-07
   value_max: 2.84
   value_std: 0.37
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=1.05e-06).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=1.32e-07).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 4 combined datasets with ids:
     27293c77-342a-58df-a5d8-ed07ce7d49f0,668420ec-b47b-5742-8af7-caaac50dfbcb,bc897501-fc79-5ffe-a529-5236e70ad98f,c07aa7f1-3d54-5527-82b3-fb15b8130d69.'
   tag:
-    ID: ec65095a-ff2f-5da1-bcfb-dfc94f74ece1
+    ID: c1f4a9ae-eef1-55ff-b0e0-13e3e8bd46d3
 Sr:
 - type: scalar
   source: default
   value: 0.00407
-  value_min: 1.38e-07
+  value_min: 1.74e-08
   value_max: 0.0283
   value_std: 0.00357
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=0.76, scale=0.00306, loc=1.38e-07).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=0.76, scale=0.00306, loc=1.74e-08).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 6 combined datasets with ids:
     128b78e2-d8db-5d54-9afd-353f07520904,16d4a90d-b7a0-5fb8-a899-f9d710ea35bc,66333641-615a-51e4-a892-5eb13fb88441,a1046f86-0411-5478-b34a-e41784f32848,c299ac0b-4cd6-5b58-955d-4ca772ff1593,dd02a3aa-0f3c-561a-9270-dfd32e034895.'
   tag:
-    ID: 0c8b634b-69cf-5a4a-9b4b-0072de3f621d
+    ID: aa241f29-fc3c-559c-b6b2-4480672c408d
 Tc:
 - type: scalar
   source: default
@@ -549,50 +549,50 @@ Th:
 - type: scalar
   source: default
   value: 0.69
-  value_min: 0.000124
+  value_min: 1.57e-05
   value_max: 5.68
   value_std: 0.61
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=0.76, scale=0.52, loc=0.000124).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=0.76, scale=0.52, loc=1.57e-05).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 4 combined datasets with ids:
     494fd851-8641-5aaf-835b-002fe719efe0,9c5cf760-fef9-5782-b5e8-c4c3facbbcb5,c25d2e6d-1a72-5153-a914-353794aea9ec,fcdc9d34-bf48-50f1-a340-02176210f888.'
   tag:
-    ID: 80ec4ce7-5c20-569e-9060-e717cba5a873
+    ID: 1ae05650-cf40-5fa3-8ef9-dbb4082fe807
 U:
 - type: scalar
   source: default
   value: 0.53
-  value_min: 3.32e-06
+  value_min: 4.18e-07
   value_max: 5.7
   value_std: 0.82
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=1.11, scale=0.29, loc=3.32e-06).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=1.11, scale=0.29, loc=4.18e-07).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 5 combined datasets with ids:
     1d8ca280-1d25-5cbf-b203-d07181abb5e8,3cd7c0ac-742e-5f55-985d-81910207ed34,9b7f00c3-6394-5b29-a914-cd8639182c50,de94c012-2942-5f07-8972-f728c4828f79,eb3f9ec2-b51c-5f55-8c7c-672fb6b14ae1.'
   tag:
-    ID: 8aa1c6da-7db5-57cf-ada4-7bb674991e7f
+    ID: 0e28d748-fcbd-560b-a9f3-dfda45d0b686
 Zr:
 - type: scalar
   source: default
   value: 0.24
-  value_min: 2.35e-06
+  value_min: 2.96e-07
   value_max: 2.84
   value_std: 0.37
   probability_distribution:
     sample_size: 1000000
-    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=2.35e-06).rvs(size=1000000,
+    sampled_data: scipy.stats.lognorm(s=1.1, scale=0.13, loc=2.96e-07).rvs(size=1000000,
       random_state=21)
   unit_str: m^3/kg
   unit_base: [-1, 3, 0, 0, 0, 0, 0]
   description: 'A lognormal distribution fitted from 4 combined datasets with ids:
     2bb8855e-183c-599e-bfc8-142ae68a4861,be4ae58b-41c3-567e-92a2-863dc859a36e,fb0e3ca8-ccae-5a0e-ba50-acba4935c0c4,fcbbeab7-44fd-5deb-9c9b-64efb52a4c6d.'
   tag:
-    ID: 77058a44-366d-5e1e-b83e-9ac21489b245
+    ID: 94bd09c2-1b3d-50d2-9203-44729143db30

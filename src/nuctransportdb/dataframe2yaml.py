@@ -94,5 +94,5 @@ def export2yaml(property_df, output_file_path) -> None:
     yaml_str = dataframe2yaml_str(property_df)
 
     # Save to file
-    with open(output_file_path, "w") as f:
+    with open(output_file_path, "w", encoding="utf-8") as f:
         f.write(yaml_str)

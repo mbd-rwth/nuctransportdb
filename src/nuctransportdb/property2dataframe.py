@@ -1,5 +1,6 @@
 import os
 from importlib.resources import files
+from pathlib import Path
 import numpy as np
 import pandas as pd
 import yaml
@@ -34,7 +35,7 @@ def load_nuclide_property(yaml_property_paths):
     records = []
     for filepath in yaml_property_paths:
         # save nuclide property name
-        nuclide_property = os.path.dirname(filepath).split("/")[-1]
+        nuclide_property = os.path.basename(os.path.dirname(filepath))
         # save rock type name
         rock_type = os.path.splitext(os.path.basename(filepath))[0]
 
@@ -106,14 +107,7 @@ def load_nuclide_sorption_data():
     ]
 
     # remove the YAML file paths in default directory
-    real_path = os.path.realpath(os.path.dirname(__file__))
-    default_path = os.path.realpath(
-        os.path.join(
-            real_path,
-            os.path.join(os.path.join(data_path, "sorption_coefficient", "default")),
-        ),
-    )
     yaml_rock_property_paths = [
-        path for path in yaml_property_paths if default_path not in path
+        path for path in yaml_property_paths if Path(path).parent.name != "default"
     ]
     return load_nuclide_property(yaml_rock_property_paths)

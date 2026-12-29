@@ -137,12 +137,13 @@ def add_default_conservative_values(nuclide, props_to_load):
         "unit_base": [-1, 3, 0, 0, 0, 0, 0],
         "description": f"No default value was found for {nuclide} in {rock_type}. To avoid over-crediting retardation in the simulation, we assume this value to be zero.",
         }
-        overwrite_row["ID"] = str(
+        row.update(overwrite_row)
+        # generate the ID from the filled row
+        row["ID"] = str(
                 uuid.uuid5(
                     NTD_NAMESPACE, get_entry_str(row, nuclide),
                 ),
             )
-        row.update(overwrite_row)
         add_missing_default_nuclide_df.loc[len(add_missing_default_nuclide_df)] = row
 
     return add_missing_default_nuclide_df

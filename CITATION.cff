@@ -1,14 +1,27 @@
 # YAML 1.2
 ---
 cff-version: "1.2.0"
-title: "nuctransportdb"
+title: "NucTransportDB: A model-input database and query toolkit for radionuclide subsurface transport simulations"
 authors:
   - family-names: Chen
     given-names: Qian
+    affiliation: Methods for Model-based Development in Computational Engineering, RWTH Aachen University
     orcid: "https://orcid.org/0000-0001-7103-9330"
-date-released: 2026-07-18
-version: "1.0.1"
-repository-code: "https://github.com/CQ-QianChen/nuctransportdb"
+  - family-names: Boxberg
+    given-names: Marc Sebastian
+    affiliation: Geophysical Imaging and Monitoring, RWTH Aachen University
+    orcid: "https://orcid.org/0000-0002-8538-4650"
+  - family-names: Kowalski
+    given-names: Julia
+    affiliation: Methods for Model-based Development in Computational Engineering, RWTH Aachen University
+    orcid: "https://orcid.org/0000-0003-4123-5896"
+date-released: 2026-12-28
+identifiers:
+  - description: This DOI refers to all version
+    type: doi
+    value: "10.5281/zenodo.21462868"
+version: "1.0.2"
+repository-code: "https://github.com/mbd-rwth/nuctransportdb"
 keywords:
   - "nuclear waste transport"
   - " sorption data"

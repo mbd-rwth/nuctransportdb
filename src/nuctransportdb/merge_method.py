@@ -325,14 +325,14 @@ def generate_lognorm(value, value_std, value_min, as_string=False, **kwargs):
     Args:
         value (float): The mean of the original dataset.
         value_std (float): The standard deviation of the original dataset.
-        value_min (float): Shift the distribution to start from the minimum value.
+        value_min (float): Shift the distribution to start from the minimum value. It is ignored if it equals the mean, because the shifted distribution would have a mean of zero.
         as_string (bool): If True, return a string representation of the log-normal distribution. If False, return a log-normal distribution object. Default is False.
         **kwargs: Extra keyword arguments accepted for compatibility and ignored.
 
     Returns:
         scipy.stats._distn_infrastructure.rv_continuous_frozen | str: A log-normal distribution object if `as_string` is False, otherwise a string representation.
     """
-    if pd.isna(value_min): # check both None and NaN
+    if pd.isna(value_min) or value_min == value: # isna checks both None and NaN
         value_min = 0.0
     adjusted_mean = value - value_min
     # lognorm parameters calculated based on  https://doi.org/10.5281/ZENODO.4305949
@@ -405,10 +405,9 @@ def generate_samples(
         np.ndarray: The generated samples falls within three standard deviations of the mean.
     """
     samples_combined = []
-    # Get the nuclide name
-    rock_type = input_df_group["rock_type"].iloc[0]
     nuclide_rock_property = input_df_group["nuclide_property"].iloc[0]
     for (
+        rock_type,
         sample_size,
         sampled_data,
         value,
@@ -416,6 +415,7 @@ def generate_samples(
         value_min,
         value_max,
     ) in zip(
+        input_df_group["rock_type"],
         input_df_group["sample_size"],
         input_df_group["sampled_data"],
         input_df_group["value"],
@@ -442,6 +442,7 @@ def generate_samples(
         elif df_pdf_type == "is_lognorm_df":
             if pd.isna(value_std): # check both None and NaN
                 if nuclide_rock_property == "sorption_coefficient":
+                    # estimate the std with the CV of the rock type of this entry
                     value_std = value * dict_sorption_rock_cv[rock_type]
 
             if value == 0.0 and value_std == 0.0:

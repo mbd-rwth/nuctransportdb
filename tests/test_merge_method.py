@@ -95,6 +95,11 @@ class TestMergePropertyValue:
         assert result.iloc[0]["value_max"] is None
 
 
+    def test_minimum_equal_to_value_is_ignored(self):
+        without_minimum = mm.merge_property_value(pd.DataFrame([base_row(value=1.0)]))
+        equal_minimum = mm.merge_property_value(pd.DataFrame([base_row(value=1.0, value_min=1.0)]))
+        assert equal_minimum.iloc[0]["value"] == without_minimum.iloc[0]["value"]
+
     def test_custom_sampling_function_is_used(self):
         df = pd.DataFrame(
             [
@@ -137,3 +142,31 @@ class TestMergePropertyValue:
         result = mm.merge_property_value(df, source_type="merged")
         assert "agency" not in result.columns
         assert "value" in result.columns
+
+
+class TestMissingStdWithMixedRockTypes:
+    MARLSTONE = {"rock_type": "Marlstone", "value": 5.0, "ID": "5133cfd0-3684-5785-ad1c-47383cca3521"}
+    CARBONATE = {"rock_type": "Carbonate_rock", "value": 0.87, "ID": "95fa1828-6701-5022-970e-b30b43ba898c"}
+
+    def test_each_entry_uses_cv_of_its_own_rock_type(self, monkeypatch):
+        used = []
+        original = mm.generate_lognorm
+
+        def record_std(value, value_std, value_min, **kwargs):
+            used.append((value, value_std))
+            return original(value, value_std, value_min, **kwargs)
+
+        monkeypatch.setattr(mm, "generate_lognorm", record_std)
+        df = pd.DataFrame([base_row(sample_size=1000, **self.MARLSTONE), base_row(sample_size=1000, **self.CARBONATE)])
+        mm.generate_samples(df, "is_lognorm_df")
+
+        cv = mm.dict_sorption_rock_cv
+        assert cv["Marlstone"] != cv["Carbonate_rock"]
+        assert used == [(5.0, 5.0 * cv["Marlstone"]), (0.87, 0.87 * cv["Carbonate_rock"])]
+
+    def test_result_does_not_depend_on_row_order(self):
+        df = pd.DataFrame([base_row(**self.MARLSTONE), base_row(**self.CARBONATE)])
+        result = mm.merge_property_value(df).iloc[0]
+        reversed_result = mm.merge_property_value(df.iloc[::-1]).iloc[0]
+        for column in ["value", "value_std", "value_min", "value_max", "sampled_data", "ID"]:
+            assert result[column] == reversed_result[column]
