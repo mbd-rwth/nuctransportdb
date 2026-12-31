@@ -49,6 +49,7 @@ The site YAML file can be written by hand or generated with [smart_data_hub](htt
 
 The supported rock types are `Crystalline`, `Mudstone`, `Sandstone`, `Conglomerate`, `Limestone`, and `Dolostone`.
 If there is no sorption data for a nuclide in a rock type, a sorption coefficient of 0 (no retardation) is assumed.
+For each rock unit, the sorption entries of its rock types are merged into one entry per nuclide. How merged and default entries are computed is described in [Merged and default entries](./src/nuctransportdb/dataset/sorption_coefficient/readme.md#merged-and-default-entries).
 
 In addition, users must provide output paths for different data types. Only the path for the emitted energy data is optional. Without it, no emitted energy data is exported.
 
