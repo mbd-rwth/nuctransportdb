@@ -68,6 +68,16 @@ class TestFindMissingProperties:
         missing = find_missing_properties(df, ["Sandstone", "Mudstone"])
         assert missing == ["Sandstone"]
 
+    def test_lithology_with_data_and_an_empty_entry_is_not_missing(self):
+        # the row without an ID is an empty entry; the other row of the same lithology is still data
+        df = pd.DataFrame(
+            {
+                "ID": [None, "id-2"],
+                "simplified_lithology": [["Sandstone"], ["Sandstone"]],
+            },
+        )
+        assert find_missing_properties(df, ["Sandstone"]) == []
+
 
 class TestAddDefaultConservativeValues:
     # add_default_conservative_values
@@ -166,6 +176,24 @@ class TestAddDefaultDf:
         result = add_default_df(existing, ["Sandstone", "Mudstone"], "I")
         assert set(result["rock_type"]) == {"Sandstone", "Mudstone"}
         assert len(result) == 2
+
+    def test_row_without_id_does_not_drop_data_of_the_same_rock_type(self):
+        data_row = {
+            **dict.fromkeys(create_empty_sorption_pd().columns),
+            "rock_type": "Sandstone",
+            "nuclide": "I",
+            "simplified_lithology": ["Sandstone"],
+        }
+        existing = pd.DataFrame(
+            [
+                {**data_row, "ID": "existing-id-1", "value": 5.0},
+                {**data_row, "ID": "existing-id-2", "value": 6.0},
+                {**data_row, "ID": None},  # an empty entry
+            ],
+        )
+        result = add_default_df(existing, ["Sandstone"], "I")
+        # only the empty entry is dropped; Sandstone has data, so no default is added
+        assert list(result["ID"]) == ["existing-id-1", "existing-id-2"]
 
 
     def test_nan_replaced_with_none_in_output(self):

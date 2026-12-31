@@ -23,7 +23,7 @@ C:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 8f4bb4e0-f972-58c9-b20e-670c4038ab8d
+    ID: b95cda2b-efc7-5a74-a737-eb9ee89ee6ee
 - source: stenhouse1995
   type: scalar
   value: 0.0
@@ -48,7 +48,7 @@ C:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: d91719f7-7729-5b12-85a3-7f821e16cf28
+    ID: f112b338-ea96-50a0-b344-a4aa6d7dd51e
 - source: carbol1997
   type: scalar
   value: 0.001
@@ -72,7 +72,7 @@ C:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: ff1089de-f4a3-561e-b0f7-70448931fe49
+    ID: c192efaa-2350-5bde-8979-e422a0ba9b97
 - source: carbol1997
   type: scalar
   value: 0.001
@@ -96,7 +96,7 @@ C:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 92eb833c-47c0-5770-a430-e11a675fc67d
+    ID: 28ce3343-851c-546b-b21a-e563280f8ee6
 Cl:
 - source: stenhouse1995
   type: scalar
@@ -122,7 +122,7 @@ Cl:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: a9257012-862a-5c42-8f64-9b9f13d64c90
+    ID: 47cc2414-00ee-50d9-922a-06b33eed88c9
 - source: stenhouse1995
   type: scalar
   value: 0.0
@@ -147,7 +147,7 @@ Cl:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 653bd876-f350-566f-b4dc-75db38995f26
+    ID: 9747939f-3fbf-5ce7-ba4d-dce2bfa832d5
 - source: carbol1997
   type: scalar
   value: 0.0
@@ -171,7 +171,7 @@ Cl:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 05d5d716-cb33-5679-9fe3-980f9e59c19c
+    ID: ca05cb17-83b2-5e4c-8d29-abdb620b13c6
 - source: carbol1997
   type: scalar
   value: 0.0
@@ -195,7 +195,7 @@ Cl:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 65afeb56-e20c-55f0-8113-64d546158b18
+    ID: 277d1c29-962e-5897-9f73-df50b0b4366a
 Ni:
 - source: stenhouse1995
   type: scalar
@@ -221,7 +221,7 @@ Ni:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 484c8143-82fc-52d8-b19c-6840ef7b169c
+    ID: a26263df-1177-59f7-97bb-8e3aa27b025a
 - source: stenhouse1995
   type: scalar
   value: 0.5
@@ -246,7 +246,7 @@ Ni:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 9efa62d1-529d-5f9f-82b1-11959e45b589
+    ID: 3a68cc54-7b13-58fe-9af7-70e5edeb1fd8
 - source: carbol1997
   type: scalar
   value: 0.1
@@ -270,7 +270,7 @@ Ni:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: ac858233-3994-547f-9ced-ff3603b8036a
+    ID: e4635bc7-b836-552d-8ac1-bdb6818585c7
 - source: carbol1997
   type: scalar
   value: 0.02
@@ -294,7 +294,7 @@ Ni:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: ef072e87-461f-52a5-8e2e-0a280800f033
+    ID: 5551be3d-1f0f-537d-94e2-b07cb56dbe2e
 Se:
 - source: stenhouse1995
   type: scalar
@@ -320,7 +320,7 @@ Se:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 473953e3-54b0-5ef1-92a4-52516ec414a6
+    ID: e2ad2a2e-9468-50b0-9472-ba9117c59ca1
 - source: stenhouse1995
   type: scalar
   value: 0.01
@@ -345,7 +345,7 @@ Se:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 0b67d734-c0cd-5c78-9bbb-145cfccce1de
+    ID: ff2eb4a8-937c-500a-ac37-43ccffda0f4f
 - source: carbol1997
   type: scalar
   value: 0.001
@@ -369,7 +369,7 @@ Se:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 791f6564-6d4e-5833-9d29-5c1ae5eb2343
+    ID: 35ae0d60-53a0-50c2-9819-3693ca6339e1
 - source: carbol1997
   type: scalar
   value: 0.001
@@ -393,7 +393,7 @@ Se:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 03fb8b4f-983a-5544-8371-a417cc4f44ab
+    ID: b6f3fa58-aa08-54ed-9a83-42444cc6d599
 Sr:
 - source: stenhouse1995
   type: scalar
@@ -419,7 +419,7 @@ Sr:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: ac3defcc-5cc6-5cb3-b69b-6f49e2c73f44
+    ID: 37c48547-d9a7-50a2-a535-c3298d250e4e
 - source: stenhouse1995
   type: scalar
   value: 0.01
@@ -444,7 +444,7 @@ Sr:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 6f4d7225-debb-5dbe-a0c2-e16058378f9d
+    ID: 70a73c1a-95a4-57f0-9d51-d0d4d624f4bb
 - source: carbol1997
   type: scalar
   value: 0.01
@@ -468,7 +468,7 @@ Sr:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: ab559c13-de08-56af-a4de-8f7d643cbe7d
+    ID: 8ac1184a-eae1-588d-b794-13aad474dfb0
 - source: carbol1997
   type: scalar
   value: 0.0002
@@ -492,7 +492,7 @@ Sr:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: bf0b4adf-ef0c-5900-a330-80c2d0ca8d43
+    ID: 3548efee-2ed7-5d9b-b7f2-f6b464d589fb
 Zr:
 - source: stenhouse1995
   type: scalar
@@ -518,7 +518,7 @@ Zr:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 3757575a-b082-51be-bc95-d04f33ed855c
+    ID: db025691-f76e-52fa-b60d-8ba4dd5ce876
 - source: stenhouse1995
   type: scalar
   value: 1
@@ -543,7 +543,7 @@ Zr:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 9a6b62b3-4db0-59d6-a59d-47122af02cdc
+    ID: c5833b6b-41c6-59d3-a4eb-7f380d25659d
 - source: carbol1997
   type: scalar
   value: 1.0
@@ -567,7 +567,7 @@ Zr:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 611d6bc4-7b75-5694-b631-03cafd3d0175
+    ID: 0fab9008-1762-59a4-9e38-06aef990aaf3
 - source: carbol1997
   type: scalar
   value: 1.0
@@ -591,7 +591,7 @@ Zr:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 0a486d24-f4fc-58d6-ab00-1aca3b01c49f
+    ID: e80dce21-4a75-5626-afe6-1a249e854e57
 Nb:
 - source: stenhouse1995
   type: scalar
@@ -618,7 +618,7 @@ Nb:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 1b69207b-7cb6-5bd9-8d0e-ecf97832f74a
+    ID: f6dd54c6-0f80-58ef-a52e-b47f8e6fd66b
 - source: stenhouse1995
   type: scalar
   value: 1
@@ -643,7 +643,7 @@ Nb:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 6f9b7a70-d2f5-52c8-8973-f5486387faaf
+    ID: 2fc7a8f7-751c-5f4d-a856-9f710d8b772d
 - source: carbol1997
   type: scalar
   value: 1.0
@@ -667,7 +667,7 @@ Nb:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 58fef2b0-d7fb-5831-aa28-b0c4d6ffeef8
+    ID: 5c8ee338-a361-5532-a25e-3e8337597623
 - source: carbol1997
   type: scalar
   value: 1.0
@@ -691,7 +691,7 @@ Nb:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: f005028f-0736-510a-bca9-32d5423fe0e9
+    ID: 6302ab81-d793-5701-afa1-6cdc364975f9
 
 Tc:
 - source: stenhouse1995
@@ -719,7 +719,7 @@ Tc:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 85021eef-83fe-593e-bcea-46bb23eb943d
+    ID: e0346346-e89e-56fe-95ed-14e243b4a115
 - source: stenhouse1995
   type: scalar
   value: 0.05
@@ -745,7 +745,7 @@ Tc:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 5c94fc32-0d96-5738-91c2-3f3ce52028e1
+    ID: bf0e6516-7a02-5737-b0aa-682b970ae8f4
 - source: stenhouse1995
   type: scalar
   value: 0.5
@@ -771,7 +771,7 @@ Tc:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: f2a46b4e-733f-5a4a-97f0-4b6be63b7b62
+    ID: 1001e62e-6d7c-59fb-b084-887da1012f6d
 - source: stenhouse1995
   type: scalar
   value: 0.05
@@ -797,7 +797,7 @@ Tc:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 8519af6d-27d9-564f-bacd-ef545f1fd742
+    ID: de0d5f69-1366-52df-b951-c21d3e85bb9c
 - source: carbol1997
   type: scalar
   value: 1.0
@@ -821,7 +821,7 @@ Tc:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: d3cb181d-1175-5e9d-a08a-364f2afc8b5e
+    ID: cdb666c7-30c2-5e3e-9ba1-26091e191c32
 - source: carbol1997
   type: scalar
   value: 1.0
@@ -845,7 +845,7 @@ Tc:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: b887bfed-93c0-58d0-af3f-abaa7c8e9fbb
+    ID: 2a550fc9-9418-55ad-b540-b5883ba333d9
 - source: carbol1997
   type: scalar
   value: 0.0
@@ -869,7 +869,7 @@ Tc:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 70268198-02ee-5eb4-b3b0-1d9b60af8ee9
+    ID: 79400b21-63a6-55c9-a8ac-44c7f0a17212
 - source: carbol1997
   type: scalar
   value: 0.0
@@ -893,7 +893,7 @@ Tc:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 1488dad9-a970-5cc9-85cd-975188f3728e
+    ID: ca9e9ced-8bc6-5f47-928d-856e6e79716f
 Pd:
 - source: stenhouse1995
   type: scalar
@@ -920,7 +920,7 @@ Pd:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: b49d6f15-9bcb-5c6b-a366-4d361d626f0b
+    ID: 52501b93-f809-5815-8760-f37821875933
 - source: stenhouse1995
   type: scalar
   value: 0.5
@@ -945,7 +945,7 @@ Pd:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 161aedc3-d018-52fd-96c1-4c6da3c68bca
+    ID: 230976b0-1c2c-52a8-8772-2137be837839
 - source: carbol1997
   type: scalar
   value: 0.1
@@ -969,7 +969,7 @@ Pd:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 836b041a-8cbd-592b-b64c-8fdd9db06678
+    ID: 35aa2b82-c3ec-568c-b317-53c43d0aec92
 - source: carbol1997
   type: scalar
   value: 0.01
@@ -993,7 +993,7 @@ Pd:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 8f14a5fc-bea8-5516-b49c-fc5f94276408
+    ID: 35d5b290-e65d-5401-aa3d-9d68d27220ff
 Sn:
 - source: stenhouse1995
   type: scalar
@@ -1020,7 +1020,7 @@ Sn:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 0673ec5a-8f5e-55d9-b3d8-35b9b9c31947
+    ID: 85fd6157-879e-5cb9-85ff-1ab06f67f755
 - source: stenhouse1995
   type: scalar
   value: 0.5
@@ -1045,7 +1045,7 @@ Sn:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 436c3af6-ea6b-52e6-b17e-f72c210419c2
+    ID: 2a18fb22-10a4-52ad-b519-eff46debfadb
 - source: carbol1997
   type: scalar
   value: 0.001
@@ -1069,7 +1069,7 @@ Sn:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 1f4932fa-ff1c-5564-a753-adc264e1a8a0
+    ID: 36bccca7-3f5a-564f-858f-2232dfdaf96d
 - source: carbol1997
   type: scalar
   value: 0.001
@@ -1093,7 +1093,7 @@ Sn:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 2c2a201c-f11b-5ff3-b111-2507aa1e2f58
+    ID: 4f6aff62-5b0a-552e-b8f1-92584d07ff69
 I:
 - source: stenhouse1995
   type: scalar
@@ -1119,7 +1119,7 @@ I:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: f3578a20-7c40-587e-a727-7fd6e331e017
+    ID: 97277bf7-0779-5c8e-848f-f1ebdb6ba87b
 - source: stenhouse1995
   type: scalar
   value: 0.001
@@ -1144,7 +1144,7 @@ I:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 0faa21ae-96db-55c5-bd80-10a14e656948
+    ID: e2ba7daa-3ee5-532c-89e7-defc92dc25f4
 - source: carbol1997
   type: scalar
   value: 0.0
@@ -1168,7 +1168,7 @@ I:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: d4962362-7a7a-5eb3-937a-4a27729c1858
+    ID: 036f5d8f-600a-5957-938d-96460cd42149
 - source: carbol1997
   type: scalar
   value: 0.0
@@ -1192,7 +1192,7 @@ I:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 3a5c176d-eee6-5db1-b992-35328df128c3
+    ID: ad4a1e4d-3819-5f2c-bf65-5b371e10973c
 Ra:
 - source: stenhouse1995
   type: scalar
@@ -1218,7 +1218,7 @@ Ra:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: fff6ca0c-4e69-550d-9b44-8b1b5cd976ec
+    ID: 6576780e-4b2c-591c-818f-33608ca9a697
 - source: stenhouse1995
   type: scalar
   value: 0.5
@@ -1243,7 +1243,7 @@ Ra:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: bf0cd575-cc6f-548a-b9de-4610c919eae1
+    ID: 5e32b5a9-34cf-5b2d-839f-10f4ce222502
 - source: carbol1997
   type: scalar
   value: 0.1
@@ -1267,7 +1267,7 @@ Ra:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: deb7f5f7-1b6f-5e5a-ab86-532ceaa1ff17
+    ID: d86964ad-4ccc-5869-892a-eb330dc707de
 - source: carbol1997
   type: scalar
   value: 0.02
@@ -1291,7 +1291,7 @@ Ra:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 9789a35f-f301-5104-b759-8fe4d4dd20e8
+    ID: 28a7a88c-3ebd-5361-beb3-172a0ec96ed3
 Ac:
 - source: stenhouse1995
   type: scalar
@@ -1318,7 +1318,7 @@ Ac:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: e78bf527-e85c-5fe5-9dc8-bb1d22b8a28f
+    ID: 3a69a5a9-3a0f-545b-8140-1b3d8ba6b516
 - source: stenhouse1995
   type: scalar
   value: 5
@@ -1343,7 +1343,7 @@ Ac:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 5e02298a-def1-5951-86bf-142952edba9a
+    ID: 9aacb3b7-8841-5ddb-b645-220395b5f8c6
 - source: carbol1997
   type: scalar
   value: 3.0
@@ -1367,7 +1367,7 @@ Ac:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 4a28bb5f-8064-56aa-aeef-0ee5ec17e8f5
+    ID: eb15279c-6ef6-537f-aa3f-b42ae59f93a2
 - source: carbol1997
   type: scalar
   value: 3.0
@@ -1391,7 +1391,7 @@ Ac:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: a32fef28-ee77-5c52-b0bf-de6310e308d7
+    ID: 9df10f16-0775-5d7f-be1c-9e5ccfe59dfd
 Th:
 - source: stenhouse1995
   type: scalar
@@ -1417,7 +1417,7 @@ Th:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: ed1e0cb8-14c6-5603-913b-8dd97a1b7624
+    ID: 78183407-09bd-5c97-b28d-ad67635fc39c
 - source: stenhouse1995
   type: scalar
   value: 1
@@ -1442,7 +1442,7 @@ Th:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 2271de9a-d912-5c59-ac1e-502895bf092f
+    ID: d749cda8-0843-5666-be70-c71d529f8106
 - source: carbol1997
   type: scalar
   value: 5.0
@@ -1466,7 +1466,7 @@ Th:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 3c42072d-81e0-5cf0-a8cc-ac2d236e9acd
+    ID: c6697673-04bb-5be0-a699-b2ff2a8572d5
 - source: carbol1997
   type: scalar
   value: 5.0
@@ -1490,7 +1490,7 @@ Th:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: a861434a-97d8-5afc-8be5-a3a09d6e1892
+    ID: bebb8be9-46f3-5922-8a30-adfd96af476c
 Pa:
 - source: stenhouse1995
   type: scalar
@@ -1517,7 +1517,7 @@ Pa:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 69c436e1-c2c8-5620-bfdf-c346141e018e
+    ID: 2c91c6ed-9f83-55e7-bbc8-bc433a496f82
 - source: stenhouse1995
   type: scalar
   value: 1
@@ -1542,7 +1542,7 @@ Pa:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 31aafa2b-0d6e-5f5b-ad06-fe7b70d93b86
+    ID: 5548d36d-1cbd-5c01-9cfb-22b20ee30b4d
 - source: carbol1997
   type: scalar
   value: 1.0
@@ -1566,7 +1566,7 @@ Pa:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 366f8b8a-84de-535a-bb6a-c1ac9f290606
+    ID: f5980463-4670-5066-a645-28d0788f0bcc
 - source: carbol1997
   type: scalar
   value: 1.0
@@ -1590,7 +1590,7 @@ Pa:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 2a9b07ae-a879-5e22-aa7b-9616a8737e12
+    ID: a0b5e554-b7af-580e-9375-773d4e210c5a
 U:
 - source: stenhouse1995
   type: scalar
@@ -1618,7 +1618,7 @@ U:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 01eaf295-4a2f-577f-a2e7-b5a983d2407f
+    ID: 2793447b-3548-5714-a068-d096e0ed4384
 - source: stenhouse1995
   type: scalar
   value: 1
@@ -1645,7 +1645,7 @@ U:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 51a8b2c1-1a0a-57a8-b12b-39e5fa7fa605
+    ID: a06424ce-a5bd-56d7-bae4-e50fbb64c9fd
 - source: stenhouse1995
   type: scalar
   value: 1
@@ -1671,7 +1671,7 @@ U:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: e4cc8952-a4b9-5a64-87c7-2af7be5ebfa0
+    ID: 66e266f2-8a45-5ea7-9d2e-0439e7ef0728
 - source: stenhouse1995
   type: scalar
   value: 1
@@ -1697,7 +1697,7 @@ U:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: d69aec2f-dc1a-5be9-bcc4-c8d74d195227
+    ID: 413cf8fc-4844-5a2f-927f-7e8f7433105b
 - source: carbol1997
   type: scalar
   value: 5.0
@@ -1721,7 +1721,7 @@ U:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 1b7374d9-8b5b-5002-9eb2-707a6ed185ed
+    ID: f7621eb9-9ac0-5e4c-8f78-445b8aff68e7
 - source: carbol1997
   type: scalar
   value: 5.0
@@ -1745,7 +1745,7 @@ U:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 9d105bbf-bb68-5dda-8c83-809dd551229f
+    ID: 0e2f2ca8-5ec4-55a2-ac94-3d6e26812bc5
 - source: carbol1997
   type: scalar
   value: 0.01
@@ -1769,7 +1769,7 @@ U:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: a9bf0075-3edd-5438-b9cd-014117b7ff5d
+    ID: 43f82389-9188-51d3-9ed2-4ff243461177
 - source: carbol1997
   type: scalar
   value: 0.005
@@ -1793,7 +1793,7 @@ U:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 96dc8eb5-e93d-507c-ad32-83c21a8a7a5a
+    ID: 052b5b7e-4cb9-50cb-a229-100fd220b142
 Np:
 - source: stenhouse1995
   type: scalar
@@ -1820,7 +1820,7 @@ Np:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 930a4201-5f43-52ea-8f2d-b5e2506cb459
+    ID: f1677ab8-26af-5919-bde0-bcbd2ff243a8
 - source: stenhouse1995
   type: scalar
   value: 1
@@ -1845,7 +1845,7 @@ Np:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 3d271d26-71ac-57b8-8aa6-454ae2c2ed0f
+    ID: 6a2af89b-803a-590d-ad6f-117492efccd2
 - source: carbol1997
   type: scalar
   value: 5.0
@@ -1869,7 +1869,7 @@ Np:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 4a7411b4-41d3-50cb-bf3c-e7bd55ff0533
+    ID: a89fcf80-864d-5d90-9326-6858d296fb42
 - source: carbol1997
   type: scalar
   value: 5.0
@@ -1893,7 +1893,7 @@ Np:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: e36e09e9-00da-597a-ac88-d17449c27e8f
+    ID: f0350b29-ff77-552f-8695-70943dbba1cd
 - source: carbol1997
   type: scalar
   value: 0.01
@@ -1917,7 +1917,7 @@ Np:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: a44e71c8-41d3-5938-8aa5-7803b013cfa1
+    ID: 68e2c54a-bdb6-501c-a319-5ee76eefa31e
 - source: carbol1997
   type: scalar
   value: 0.005
@@ -1941,7 +1941,7 @@ Np:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 32683cf4-72e0-572b-82c7-2c79eee49f0a
+    ID: 47b24035-a08b-5d78-acbf-d0ad8fca7028
 Pu:
 - source: stenhouse1995
   type: scalar
@@ -1967,7 +1967,7 @@ Pu:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 6fde0429-fdf4-525d-aa44-09ccd7405d3d
+    ID: 05f59f80-5922-5ffa-83e8-4fed181d128a
 - source: stenhouse1995
   type: scalar
   value: 5
@@ -1992,7 +1992,7 @@ Pu:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 701ed0eb-5751-5e08-a17f-0d01ac802838
+    ID: 217f09db-b3fd-5c23-a448-bf49183ecbef
 - source: carbol1997
   type: scalar
   value: 5.0
@@ -2016,7 +2016,7 @@ Pu:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: b1a00d80-18a7-501d-a2ee-30e439cb068e
+    ID: 9fbd1e5e-396b-5697-b153-5d13799a1f05
 - source: carbol1997
   type: scalar
   value: 5.0
@@ -2040,7 +2040,7 @@ Pu:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 52c59c09-cd2c-52d9-b09f-3a0a66168610
+    ID: ab3a45c1-1473-5313-a68a-3f58e90d3b5e
 Am:
 - source: stenhouse1995
   type: scalar
@@ -2066,7 +2066,7 @@ Am:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: bf795d91-4fe3-53cf-8c58-5d71cc32dfd9
+    ID: 2fb64602-95b6-58b6-9496-0271fa370e00
 - source: stenhouse1995
   type: scalar
   value: 5
@@ -2091,7 +2091,7 @@ Am:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: febcbe4a-2203-5bdd-ad9f-a01d9ebe0014
+    ID: fd7d0053-dd70-51df-b862-6649d3f771ae
 - source: carbol1997
   type: scalar
   value: 3.0
@@ -2115,7 +2115,7 @@ Am:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: e7276274-c26e-5ff3-8549-2c559c50c82d
+    ID: 4e77260f-7bec-5a9c-bd1c-7abbd226005a
 - source: carbol1997
   type: scalar
   value: 3.0
@@ -2139,7 +2139,7 @@ Am:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 820d1b65-0449-581a-9652-b4532c6232e4
+    ID: 42058b1c-4768-5ff4-a08c-29627b2d92fb
 Cm:
 - source: stenhouse1995
   type: scalar
@@ -2166,7 +2166,7 @@ Cm:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 68409021-2792-5c0c-859a-386c606a8f5a
+    ID: 75aee2fa-c41a-5ddc-8f89-188321da0f02
 - source: stenhouse1995
   type: scalar
   value: 5
@@ -2191,7 +2191,7 @@ Cm:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 4fbd4264-293a-51f0-8d88-36e87f3a292e
+    ID: 371e7941-5b3e-51e4-a2a5-204ea6a31a39
 - source: carbol1997
   type: scalar
   value: 3.0
@@ -2215,7 +2215,7 @@ Cm:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 4e2fec64-8788-542a-a7f9-da99475efb94
+    ID: e0c7cfee-9ef1-5416-ab3e-117cff2f9c3e
 - source: carbol1997
   type: scalar
   value: 3.0
@@ -2239,7 +2239,7 @@ Cm:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: b8b7d878-d850-5455-9379-31b46cc343b8
+    ID: d557047b-d650-5200-9ce5-4b63e154bfa8
 Pb:
 - source: stenhouse1995
   type: scalar
@@ -2266,7 +2266,7 @@ Pb:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 53b439c3-cdbb-529a-b3be-9c5de6a73505
+    ID: 3d1893ae-5964-5588-b18a-6055540eb22d
 - source: stenhouse1995
   type: scalar
   value: 0.5
@@ -2291,7 +2291,7 @@ Pb:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 65a5b586-9074-5db5-b105-5a854c1bd214
+    ID: 840c7eab-05b8-5267-8c5d-888bb32d3603
 Co:
 - source: carbol1997
   type: scalar
@@ -2316,7 +2316,7 @@ Co:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 7cac7042-10ad-55d1-9e29-79927a2cda9d
+    ID: 851b976c-a179-5264-978e-1de26917df77
 - source: carbol1997
   type: scalar
   value: 0.02
@@ -2340,7 +2340,7 @@ Co:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 6f99608f-f327-5f51-80e3-82508e66ff5e
+    ID: 38e08d2b-1c1a-5fad-b7a9-fc4d123f2752
 Kr:
 - source: carbol1997
   type: scalar
@@ -2365,7 +2365,7 @@ Kr:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: fbf35d36-3ded-5d63-bded-bfef30d8f258
+    ID: fe479c4d-650d-54f3-9a05-63fb08504efc
 - source: carbol1997
   type: scalar
   value: 0.0
@@ -2389,7 +2389,7 @@ Kr:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 7a8eb866-9dd5-55bc-9a8c-be67dca25a58
+    ID: f1ca621d-a830-5cf7-bb43-dcf541e26cc1
 Ag:
 - source: carbol1997
   type: scalar
@@ -2414,7 +2414,7 @@ Ag:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 9fd7ae09-9f76-5417-8dfd-7f8fe26a28c0
+    ID: 8142ab88-6b53-52f3-9da8-175b18ab26c4
 - source: carbol1997
   type: scalar
   value: 0.05
@@ -2438,7 +2438,7 @@ Ag:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 1d72059b-84f0-59ca-9b5d-72c95ae2a3bd
+    ID: faa030e6-e710-5c59-a6e5-0619375da224
 Cd:
 - source: carbol1997
   type: scalar
@@ -2463,7 +2463,7 @@ Cd:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 8aaf5046-9597-5f9e-b762-e2d109ad9653
+    ID: c317772f-330a-5f59-83e7-26662a8d26f9
 - source: carbol1997
   type: scalar
   value: 0.02
@@ -2487,7 +2487,7 @@ Cd:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 902b7cc4-0156-57b0-bcc1-1627ce4826c7
+    ID: eb1ee141-0081-58de-b5d8-44fbb005fa4e
 Cs:
 - source: stenhouse1995
   type: scalar
@@ -2514,7 +2514,7 @@ Cs:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: f64224f9-ddeb-547e-bc07-50fc55cb3911
+    ID: ca0b9dff-97e5-54ca-81bc-ec0e4df2a5f6
 - source: stenhouse1995
   type: scalar
   value: 0.5
@@ -2540,7 +2540,7 @@ Cs:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: 801aba20-5504-5ff9-95e2-429645fca789
+    ID: b59353c7-7d06-53db-9ab4-4b9041796370
 - source: stenhouse1995
   type: scalar
   value: 0.1
@@ -2566,7 +2566,7 @@ Cs:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: dab61f37-0b5b-54e6-9895-008bf9b263f5
+    ID: 7736248a-b9f7-5f5f-b9d7-686dcd8ed8e4
 - source: stenhouse1995
   type: scalar
   value: 0.1
@@ -2592,7 +2592,7 @@ Cs:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Crystalline]
-    ID: d2fe6423-db51-5a2c-984f-4ef88e6911b3
+    ID: ff04f02f-cfbd-5e15-bdd4-6ac44e55e02c
 - source: carbol1997
   type: scalar
   value: 0.5
@@ -2616,7 +2616,7 @@ Cs:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 49c2b1e1-2e57-5a10-a025-beb478bfab3b
+    ID: fad2b466-0977-5c05-a81c-d51a7c39f4ec
 - source: carbol1997
   type: scalar
   value: 0.05
@@ -2640,7 +2640,7 @@ Cs:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: cad63431-6693-5720-a023-d58b1d819aed
+    ID: b4afee58-7179-539d-9ecd-a593f998c92d
 Sm:
 - source: carbol1997
   type: scalar
@@ -2665,7 +2665,7 @@ Sm:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: e515fcf2-3cb6-5f7b-b86b-a07e6ee0cb8d
+    ID: 67bfad07-6a17-5524-871c-8fa9f36e456d
 - source: carbol1997
   type: scalar
   value: 2.0
@@ -2689,7 +2689,7 @@ Sm:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 7b3a5c75-7811-517a-a936-f2bd57874005
+    ID: 77fb805e-8809-5a70-b8bd-6dcddbb7d2d8
 Eu:
 - source: carbol1997
   type: scalar
@@ -2714,7 +2714,7 @@ Eu:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: fb074810-dea6-569e-a447-4046ff0f8a7e
+    ID: 85c5388f-5c2b-5e1f-aa23-fc08ba75d6dd
 - source: carbol1997
   type: scalar
   value: 2.0
@@ -2738,7 +2738,7 @@ Eu:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: ac066d24-441c-5555-8efe-01e801edcba2
+    ID: d7833a79-4b02-5252-8008-fd954dce6484
 Ho:
 - source: carbol1997
   type: scalar
@@ -2763,7 +2763,7 @@ Ho:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: 9d8b280b-d4a9-543f-b251-c9202ad57ba3
+    ID: 19e5de38-d2cd-5fc2-be5d-d7d6bec4a8a7
 - source: carbol1997
   type: scalar
   value: 2.0
@@ -2787,4 +2787,4 @@ Ho:
     agency: [SKB]
     location: [Sweden]
     simplified_lithology: [Crystalline]
-    ID: dc7e9a15-33f4-507b-b4c8-a5b4f1bf15df
+    ID: 14f196c1-917b-5f20-b614-226ae5ab5f5b

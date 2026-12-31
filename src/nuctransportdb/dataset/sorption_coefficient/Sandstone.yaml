@@ -19,7 +19,7 @@ C:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: f4d5803e-e0a6-5ec4-885d-860e8d3aaade
+    ID: 0d2bc3cf-601a-5250-9b5a-ec31681690ec
 - source: keesmann2005
   type: scalar
   value: 5e-3
@@ -40,7 +40,7 @@ C:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 7131995a-c974-5891-b26a-9a2c6f56e76e
+    ID: 517cc4a7-0d7e-513c-b459-7f5cde8a3f58
 Cl:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -62,7 +62,7 @@ Cl:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 24508da6-908d-5118-b060-d6780bf0b798
+    ID: df79db4a-7f40-52f5-ab50-a087061f76f6
 - source: keesmann2005
   type: scalar
   value: 5e-4
@@ -83,7 +83,7 @@ Cl:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: b0a2b14d-c9e6-5865-ba2f-da631905f1f1
+    ID: 7c9902aa-1e03-5a32-b47e-1ec230b0c68c
 Ni:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -105,7 +105,7 @@ Ni:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: e72a700d-edc6-5db7-bd38-352d988ecb17
+    ID: 77f76168-3422-5928-b9a1-c299ee791de1
 - source: keesmann2005
   type: scalar
   value: 1e-2
@@ -126,7 +126,7 @@ Ni:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 55a1e2d5-3c76-538a-a2b5-6cc405789b58
+    ID: 2d67544d-3823-5dea-bc38-c349cabdabcf
 Se:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -148,7 +148,7 @@ Se:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 403e8e09-b8b1-571c-8c8d-c24f0d2d7db6
+    ID: eeed3a68-2460-5546-bdbe-e7784cee16aa
 - source: keesmann2005
   type: scalar
   value: 3e-4
@@ -169,7 +169,7 @@ Se:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: e78b913c-7ec6-5b14-a80d-d09583f46995
+    ID: 3ae74cd7-c090-5061-b5e8-0dce3937dd5e
 Zr:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -191,7 +191,7 @@ Zr:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 400fd500-d92d-5b6e-bf88-294f40aa685c
+    ID: 75728043-1464-58ff-92ac-72349d69b658
 - source: keesmann2005
   type: scalar
   value: 1e-1
@@ -212,7 +212,7 @@ Zr:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 79adb049-741c-5a15-bdee-77a856caebeb
+    ID: 0f757c10-dc01-59c1-8f51-9114857a2b7a
 Mo:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -234,7 +234,7 @@ Mo:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 91bb1555-d299-525c-bbee-d5c183f85a9b
+    ID: 9867d867-b7ae-556b-8961-fe8725f73d13
 - source: keesmann2005
   type: scalar
   value: 1e-3
@@ -255,7 +255,7 @@ Mo:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 10e617fb-a6db-594b-8ba5-cca96ffed64a
+    ID: d53c92da-4c92-5032-9c56-3faf7aa8851c
 Tc:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -277,7 +277,7 @@ Tc:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 8aa5f52f-310e-5aaf-ad72-8b73083b6a54
+    ID: 1a0227b1-1aae-5d50-a6c0-4de37588c3d3
 - source: keesmann2005
   type: scalar
   value: 7e-3
@@ -298,7 +298,7 @@ Tc:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: b4803fde-19fe-52b8-8b25-926530709953
+    ID: 87e77cd7-4031-503d-af9f-5e512fcb913b
 Sn:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -320,7 +320,7 @@ Sn:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 17d794af-76d6-5a55-88cb-7aac61648deb
+    ID: 306c46fa-9140-575e-b60f-6318ea4e19dc
 - source: keesmann2005
   type: scalar
   value: 2e-1
@@ -341,7 +341,7 @@ Sn:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 5567c182-e6e6-5537-93c5-84fae1a3ad64
+    ID: 4cfaa276-7f65-55f2-981f-6488f805445c
 I:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -363,7 +363,7 @@ I:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 8ea3ca35-4613-56f1-b797-d883e7c937bc
+    ID: fef76a2e-5ed8-58fa-9a81-9abb8821a58b
 - source: keesmann2005
   type: scalar
   value: 5e-4
@@ -384,7 +384,7 @@ I:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 0252b747-8f04-55d8-b79e-a3d4c35d249a
+    ID: e2931197-7897-5375-8b9d-c9a16f69d6e0
 Cs:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -406,7 +406,7 @@ Cs:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 99f53a51-0f66-5bd9-ad32-0481956d5f37
+    ID: 7f301482-7464-529f-a04b-dfc12ecce6d8
 - source: keesmann2005
   type: scalar
   value: 1e-3
@@ -427,7 +427,7 @@ Cs:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 1b0685e4-c006-5401-b39c-9c6979dda546
+    ID: bc155842-2462-5cdf-8cbd-d5a9531c57d5
 Ra:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -449,7 +449,7 @@ Ra:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 2493318c-58d1-5f4f-b9ce-557423db1654
+    ID: 21467a35-831c-5ce4-8c79-58a05c5f82d4
 - source: keesmann2005
   type: scalar
   value: 9e-4
@@ -470,7 +470,7 @@ Ra:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 24798a2a-962b-5dc3-a8c6-fb054afe37da
+    ID: 5ea3197a-66a1-5b75-86cb-912cff92a52f
 Th:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -492,7 +492,7 @@ Th:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: c835e716-a476-50f9-897b-9d2c7eb62989
+    ID: 7d2e29e4-7ea0-5cac-a768-6e378be64f1e
 - source: keesmann2005
   type: scalar
   value: 3e-1
@@ -513,7 +513,7 @@ Th:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 77bf23f4-467a-5634-b793-c4191375e7df
+    ID: 5f24a0e4-e04e-5ad5-914f-c64082162867
 Pa:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -535,7 +535,7 @@ Pa:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 4bd941de-e253-59a9-8d29-d41c69329da3
+    ID: 7e37e2f3-3cf5-5f0e-9bb3-c28b87b5e81b
 - source: keesmann2005
   type: scalar
   value: 1
@@ -556,7 +556,7 @@ Pa:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: fd3b0e2b-71a1-5c04-a4e6-37c33a9d810a
+    ID: f465d32d-e17b-5ca0-b04c-0b6a3ad98851
 U:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -578,7 +578,7 @@ U:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: b3b1ca5f-e3d6-50b5-9fb3-3f26fd2bc4ee
+    ID: 204d7816-a2c1-51d3-9edc-7acf5b35d8f9
 - source: keesmann2005
   type: scalar
   value: 2e-3
@@ -599,7 +599,7 @@ U:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 3b215c7e-a472-595a-883c-2b3648b4525f
+    ID: f3d3ff9d-36e9-5ffe-aaee-3975d1b4e760
 Np:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -621,7 +621,7 @@ Np:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: e7ec288d-78d0-5790-9218-d58981737ad9
+    ID: 905e97e1-e890-514d-8385-e37638b6a2ef
 - source: keesmann2005
   type: scalar
   value: 3e-2
@@ -642,7 +642,7 @@ Np:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: c60773c1-2f9b-547e-ac16-efe596def17c
+    ID: 1977b4c4-1079-5669-9459-b243d1b7b3f8
 Pu:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -664,7 +664,7 @@ Pu:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 8c0526fb-c9b6-5b2c-8bf7-4e9105b13415
+    ID: f650352e-746d-5710-9dc2-965df0496b0e
 - source: keesmann2005
   type: scalar
   value: 1
@@ -685,7 +685,7 @@ Pu:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 5e6528d3-1826-5d58-94d3-34611b764762
+    ID: a6310f03-cbbe-5cc3-b3fa-5156119319c2
 Am:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -707,7 +707,7 @@ Am:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: c4ace274-1b93-5d78-918c-857ebda33f05
+    ID: 433e8e2e-359b-54e6-82f9-f8a304807d0d
 - source: keesmann2005
   type: scalar
   value: 1
@@ -728,7 +728,7 @@ Am:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 8c62b9d9-c6ef-5134-8ca3-703c6ac74636
+    ID: 4acfa387-0b72-57e6-b5e2-02cf5c0a9f8a
 Cm:
 - source: suter1998 cited in keesmann2005
   type: scalar
@@ -750,7 +750,7 @@ Cm:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate]
-    ID: 0b4853e3-565e-5e21-a71e-8f5ac2e863f2
+    ID: 802e7c52-aff9-54a2-bf8c-22705f6f457a
 - source: keesmann2005
   type: scalar
   value: 1
@@ -771,7 +771,7 @@ Cm:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: de3265fd-15eb-5cde-9821-d52f3e9b4328
+    ID: 0dc3908f-b528-581b-95c0-414ac3140786
 Rb:
 - source: keesmann2005
   type: scalar
@@ -793,7 +793,7 @@ Rb:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 661f5588-3784-5985-8a34-4102445fbbb1
+    ID: c93d87ea-2481-5c9d-aaef-d9c03d01007b
 Nb:
 - source: keesmann2005
   type: scalar
@@ -815,7 +815,7 @@ Nb:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: c41a8b0e-8632-5fd5-b45d-0417d588b72d
+    ID: 66caaf77-8d3c-5b30-83c2-546a6d1fe01c
 Pd:
 - source: keesmann2005
   type: scalar
@@ -837,7 +837,7 @@ Pd:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 5f48a1d6-09da-590d-a2b6-a6bed408cf1c
+    ID: ddeea1c7-fbe2-58c1-be48-6ba8c0ea7059
 Eu:
 - source: keesmann2005
   type: scalar
@@ -859,7 +859,7 @@ Eu:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 2659282b-1073-5c0b-948a-e6cc0fd544ed
+    ID: ab6d97dd-5b77-5650-a0e0-9bdede84a54e
 Sm:
 - source: keesmann2005
   type: scalar
@@ -881,7 +881,7 @@ Sm:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: e90616dc-3dc0-57ba-80da-d504ee8255f7
+    ID: 23815a67-e753-574a-895e-e9baf3918f47
 Pb:
 - source: keesmann2005
   type: scalar
@@ -903,7 +903,7 @@ Pb:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 80ca156e-8979-5d75-bc81-91763f74d625
+    ID: 503c657d-c328-5666-9fa1-0308af496093
 Po:
 - source: keesmann2005
   type: scalar
@@ -925,7 +925,7 @@ Po:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 238ef28c-c0ba-5b3c-884d-b8902bac73b6
+    ID: 6bd80551-5dcb-5057-aaae-04e28406e142
 Sr:
 - source: keesmann2005
   type: scalar
@@ -947,4 +947,4 @@ Sr:
     agency: [GRS]
     location: [Gorleben, Lower-Saxony, Germany]
     simplified_lithology: [Sandstone, Conglomerate, Mudstone]
-    ID: 3031816c-56e7-564d-924c-ec125fe37adf
+    ID: 1494e8ce-9319-5bc3-831c-622cfa8e0a6c

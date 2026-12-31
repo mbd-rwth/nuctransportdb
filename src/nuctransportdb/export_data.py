@@ -21,6 +21,7 @@ from nuctransportdb.property2dataframe import load_nuclide_sorption_data
 from nuctransportdb.merge_method import generate_lognorm, format_number_adaptive
 from nuctransportdb.generate_id import get_entry_str
 from nuctransportdb.generate_id import ntd_namespace
+from nuctransportdb.generate_id import seed_from_id
 from uuid import UUID
 import uuid
 
@@ -99,8 +100,8 @@ def export_species_diffusivity_data(input_config) -> None:
             results[nuclide] = load_diffusivity_data(diffusion_group="high_diffusivity")['diffusion_coefficient']
 
         lognorm_dist = generate_lognorm(value=results[nuclide][0]['value'], value_std=results[nuclide][0]['value_std'], value_min=0, as_string=True)
-        samples_string = lognorm_dist + '.rvs(size=1000000, random_state=21)'
-        samples = eval(samples_string)
+        # the statistics are calculated from a fixed set of samples
+        samples = eval(lognorm_dist + '.rvs(size=1000000, random_state=21)')
 
         results[nuclide][0]['value'] = format_number_adaptive(np.mean(samples))
         results[nuclide][0]['value_min'] = format_number_adaptive(np.min(samples))
@@ -108,7 +109,8 @@ def export_species_diffusivity_data(input_config) -> None:
         results[nuclide][0]['value_std'] = format_number_adaptive(np.std(samples))
         results[nuclide][0]['unit_base'] = convert_to_flow_sequence(results[nuclide][0]['unit_base'])
         results[nuclide][0]['source'] = 'merged'
-        results[nuclide][0]['probability_distribution']['sampled_data'] = samples_string
+        # the random_state is added once the ID is made, because it is derived from the ID
+        results[nuclide][0]['probability_distribution']['sampled_data'] = lognorm_dist + '.rvs(size=1000000)'
         results[nuclide][0]['description'] = f"A lognormal distribution fitted from 1 dataset with id: {results[nuclide][0]['tag']['ID']}."
         results[nuclide][0]['tag'] = {'ID': None}
 
@@ -118,6 +120,9 @@ def export_species_diffusivity_data(input_config) -> None:
 
         NTD_NAMESPACE = ntd_namespace()
         results[nuclide][0]['tag']["ID"] = str(uuid.uuid5(NTD_NAMESPACE, get_entry_str(results[nuclide][0], nuclide_name=nuclide)))
+        # sample each nuclide with its own seed, so the samples of different nuclides are independent
+        seed = seed_from_id(results[nuclide][0]['tag']["ID"])
+        results[nuclide][0]['probability_distribution']['sampled_data'] = lognorm_dist + f'.rvs(size=1000000, random_state={seed})'
 
 
     path_to_save_nuclide_water_diffusivity_data = input_config["path_to_save_nuclide_water_diffusivity_data"]

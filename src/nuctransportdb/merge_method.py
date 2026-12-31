@@ -11,6 +11,7 @@ from scipy.stats import truncnorm
 from scipy.stats import uniform
 from nuctransportdb.generate_id import get_entry_str
 from nuctransportdb.generate_id import ntd_namespace
+from nuctransportdb.generate_id import seed_from_id
 from nuctransportdb.property2dataframe import preserve_value_type
 from nuctransportdb.recommended_CV import rock_CV
 
@@ -654,7 +655,7 @@ def merge_property_value(input_property, sample_size=1000000, source_type="merge
 
             # if all values are identical, then no sampling is needed
             if samples_std == 0.0:
-                samples_min, samples_max, sampling_rvs = None, None, None
+                samples_min, samples_max, sampling_dist = None, None, None
                 description_dist = "All values are identical. All samples are"
 
             else:
@@ -663,7 +664,7 @@ def merge_property_value(input_property, sample_size=1000000, source_type="merge
                     # use desired sampling functions
 
                     sampling_function = sampling_functions_by_property[nuclide_name]
-                    sampling_rvs = sampling_function(as_string=True,**sample_statistics_config) + f".rvs(size={sample_size}, random_state=21)"
+                    sampling_dist = sampling_function(as_string=True,**sample_statistics_config)
                     # get distribution description according to the sampling function
                     description_dist = distribution_descriptions.get(
                         sampling_function,
@@ -672,9 +673,12 @@ def merge_property_value(input_property, sample_size=1000000, source_type="merge
 
                 else:
                     # use log normal distribution as default sampling function
-                    sampling_rvs = generate_lognorm(as_string=True,**sample_statistics_config) + f".rvs(size={sample_size}, random_state=21)"
+                    sampling_dist = generate_lognorm(as_string=True,**sample_statistics_config)
                     # get distribution description for log normal distribution
                     description_dist = distribution_descriptions[generate_lognorm]
+
+            # the random_state is added once the ID is made, because it is derived from the ID
+            sampling_rvs = None if sampling_dist is None else f"{sampling_dist}.rvs(size={sample_size})"
 
             # Get meta information
             ids_list = list(input_nuclide_group["ID"])
@@ -715,6 +719,10 @@ def merge_property_value(input_property, sample_size=1000000, source_type="merge
                         NTD_NAMESPACE, get_entry_str(property_dict, nuclide_name),
                     ),
                 )
+                # sample each entry with its own seed, so the samples of different entries are independent
+                if sampling_dist is not None:
+                    seed = seed_from_id(property_dict["ID"])
+                    property_dict["sampled_data"] = f"{sampling_dist}.rvs(size={sample_size}, random_state={seed})"
             else:
                 msg = f"The allowed source_type entries are 'default' and 'merged'. The source_type '{source_type}' is not recognized!"
                 raise ValueError(

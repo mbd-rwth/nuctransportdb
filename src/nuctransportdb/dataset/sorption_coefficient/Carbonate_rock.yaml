@@ -21,7 +21,7 @@ H:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 5b6204b8-386c-5230-bc27-939487d01922
+    ID: 5baee35b-a828-54b4-87fb-40019c5ac504
 Be:
 - source: bradbury2010
   type: scalar
@@ -45,7 +45,7 @@ Be:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: f299f16d-c393-51bb-bb4c-0938b98cba2e
+    ID: 4d08e524-9406-5128-932a-56f5812df8a2
 C:
 - source: bradbury2010
   type: scalar
@@ -69,7 +69,7 @@ C:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 38c4e091-ef87-5eff-a11e-092190cb94c6
+    ID: 557e314e-46c8-5270-95f0-2b198e49aab4
 - source: bradbury2010
   type: scalar
   value: 0.0
@@ -92,7 +92,7 @@ C:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 95ca8f75-8336-5feb-92a4-47a873227dce
+    ID: 7d67f5e8-3f44-502e-bb37-e53c1acbd513
 Cl:
 - source: bradbury2010
   type: scalar
@@ -116,7 +116,7 @@ Cl:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: b067d79f-b9d2-53ca-a1c4-6e4f480fcf7d
+    ID: 3fe0a3bd-da0d-52c8-a8cb-f4f6db011757
 K:
 - source: bradbury2010
   type: scalar
@@ -140,7 +140,7 @@ K:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 1b515a22-1374-520f-800f-b10fb81b7fdc
+    ID: 11fc9338-b53d-5ed8-91f2-2761d7c367f2
 Ca:
 - source: bradbury2010
   type: scalar
@@ -164,7 +164,7 @@ Ca:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 57e7ad6c-092e-5802-8f3e-fd93b1e55b5a
+    ID: fc91571c-50e7-5f4d-a59a-08418cf28497
 Co:
 - source: bradbury2010
   type: scalar
@@ -188,7 +188,7 @@ Co:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 1c49a8a1-14a2-5746-a4f2-057985032045
+    ID: 999b097f-af50-5ba8-89f0-b1eea2f02a1c
 Ni:
 - source: bradbury2010
   type: scalar
@@ -212,7 +212,7 @@ Ni:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: d89508c4-23bd-562c-919e-bfaf45dd173a
+    ID: 86b28172-dc3b-5883-8e8e-e9c00ea8983e
 Se:
 - source: bradbury2010
   type: scalar
@@ -236,7 +236,7 @@ Se:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 0f16ed6f-071b-55fb-b2bd-518682262ea5
+    ID: c93e6ec8-1580-501b-bb89-cabb516cbdb9
 - source: bradbury2010
   type: scalar
   value: 4.0e-5
@@ -259,7 +259,7 @@ Se:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 00ded457-62ad-536d-91ec-ff59a2ab27dc
+    ID: b3021010-3990-5f02-9d82-3ceceb596a7f
 - source: bradbury2010
   type: scalar
   value: 0.0
@@ -282,7 +282,7 @@ Se:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: f2247d6b-d620-532e-9605-1088b47af180
+    ID: d6c499d3-e4a6-51e4-aad6-caef72c8178f
 Sr:
 - source: bradbury2010
   type: scalar
@@ -306,7 +306,7 @@ Sr:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 66333641-615a-51e4-a892-5eb13fb88441
+    ID: a013f30f-6016-539a-b69d-3f28b94bbe86
 Zr:
 - source: bradbury2010
   type: scalar
@@ -330,7 +330,7 @@ Zr:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: be4ae58b-41c3-567e-92a2-863dc859a36e
+    ID: a679d671-195c-557a-a129-834f2fb4ede1
 Hf:
 - source: bradbury2010
   type: scalar
@@ -354,7 +354,7 @@ Hf:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: dbb21a44-9beb-572a-8fe4-17e97bd4ad20
+    ID: 9cfd407a-2d66-5f50-9e06-06ff0d274b83
 Nb:
 - source: bradbury2010
   type: scalar
@@ -378,7 +378,7 @@ Nb:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 5e713d36-ba17-5e7a-b236-8778decfec44
+    ID: ffa9963a-f84a-55af-92b9-9274e4c58bf5
 Mo:
 - source: bradbury2010
   type: scalar
@@ -402,7 +402,7 @@ Mo:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 64cff072-f160-5f6f-a20c-03d41b39127a
+    ID: a6ad887d-ec71-5092-ba65-df832f4b054f
 Tc:
 - source: bradbury2010
   type: scalar
@@ -426,7 +426,7 @@ Tc:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 69e1f61e-6f06-54c1-a861-4923430dfb30
+    ID: 405097a9-158d-5a15-b307-817e6333e30b
 - source: bradbury2010
   type: scalar
   value: 0.0
@@ -449,7 +449,7 @@ Tc:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: fb6a467c-1624-5bd6-8b94-454abd2d3530
+    ID: 54226733-0aaa-5de3-9e12-a9c65e3dd997
 Ru:
 - source: bradbury2010
   type: scalar
@@ -473,7 +473,7 @@ Ru:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 97ea4978-331e-5c85-b149-56449d52444b
+    ID: b4a5ea55-2235-5c92-bd97-4f10de496918
 Pd:
 - source: bradbury2010
   type: scalar
@@ -497,7 +497,7 @@ Pd:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 7b7e02e2-92ce-56fe-8a8b-ee7f092676a4
+    ID: 50626045-15c5-51d3-a01b-ae8e24e52621
 Ag:
 - source: bradbury2010
   type: scalar
@@ -521,7 +521,7 @@ Ag:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: d9338fc0-3b92-52f3-a899-3b707fe95954
+    ID: 27c1390c-da10-5d69-985d-1614ef2c993e
 Cd:
 - source: bradbury2010
   type: scalar
@@ -545,7 +545,7 @@ Cd:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 9fb77f06-bbeb-569a-916a-97690c97736c
+    ID: a1766e99-76d8-522f-918a-46a6340ab0cc
 Sn:
 - source: bradbury2010
   type: scalar
@@ -569,7 +569,7 @@ Sn:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: c07aa7f1-3d54-5527-82b3-fb15b8130d69
+    ID: db4e5a8b-e282-5430-b4ae-c4ded46496eb
 Sb:
 - source: bradbury2010
   type: scalar
@@ -593,7 +593,7 @@ Sb:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 9041a4df-979f-5f4b-9bca-e319bcc6ee84
+    ID: f80cee32-fdb5-5d8b-bec7-e4f627163b77
 - source: bradbury2010
   type: scalar
   value: 0.0
@@ -616,7 +616,7 @@ Sb:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 82e9fc65-d276-537e-a4e1-fa8876d3a3b9
+    ID: b2d19e92-772a-5385-b52b-0a816c374cd5
 I:
 - source: bradbury2010
   type: scalar
@@ -640,7 +640,7 @@ I:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 370873ab-a70d-529d-b0a0-1d1773dbad37
+    ID: 37f1d5cf-1dcc-5b42-b3fe-f36ce1261a61
 Cs:
 - source: bradbury2010
   type: scalar
@@ -664,7 +664,7 @@ Cs:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 0c437a01-49df-5aaa-8c8b-c7fa9ec092d2
+    ID: c8e2bb0b-86d6-53c5-bc8e-43776796a0da
 Eu:
 - source: bradbury2010
   type: scalar
@@ -688,7 +688,7 @@ Eu:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 6a9168de-4a17-5291-91c0-4765aa12a2a0
+    ID: 7efb0896-e402-5c38-845e-e98928bfe1d6
 Ln:
 - source: bradbury2010
   type: scalar
@@ -712,7 +712,7 @@ Ln:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 169a76db-4993-5450-b49b-aff3f7ed1586
+    ID: 9e3864e7-cb92-5adb-b573-20cac889dc43
 Pb:
 - source: bradbury2010
   type: scalar
@@ -736,7 +736,7 @@ Pb:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 9bb5d609-b8ff-59d9-9f97-ac62a0cbcdc3
+    ID: c69e6c42-5abd-5b10-9041-876a9e9a7a05
 Po:
 - source: bradbury2010
   type: scalar
@@ -760,7 +760,7 @@ Po:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: b73e7975-8fb8-5a54-9e73-330b6e503241
+    ID: 9218fa87-0cc1-5606-80b2-09d2d0cd5fcf
 Ra:
 - source: bradbury2010
   type: scalar
@@ -784,7 +784,7 @@ Ra:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 83ea90ea-94e7-516d-87c3-4a5e3a3a12f1
+    ID: 8d21f2b5-911a-5afd-8bec-359645d37784
 Th:
 - source: bradbury2010
   type: scalar
@@ -808,7 +808,7 @@ Th:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: fcdc9d34-bf48-50f1-a340-02176210f888
+    ID: 8c490292-e31b-5bd8-9b28-adc739b830d3
 Pa:
 - source: bradbury2010
   type: scalar
@@ -832,7 +832,7 @@ Pa:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 80d00866-2b2f-5f2f-877b-73a8bcd70aa9
+    ID: 7544e164-3738-51d6-a551-43ce68738f06
 U:
 - source: bradbury2010
   type: scalar
@@ -856,7 +856,7 @@ U:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 3cd7c0ac-742e-5f55-985d-81910207ed34
+    ID: 8209b45b-5c68-5c93-b296-73afe2fd34b3
 - source: bradbury2010
   type: scalar
   value: 1.2e-3
@@ -879,7 +879,7 @@ U:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 1d8ca280-1d25-5cbf-b203-d07181abb5e8
+    ID: d47c1408-7b0e-5f1f-84ce-9737f83fb366
 Np:
 - source: bradbury2010
   type: scalar
@@ -903,7 +903,7 @@ Np:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: a0cadf94-adbc-5fec-8c1d-82732dfae945
+    ID: da3e24a1-272d-58c1-8d71-e42053bf6037
 - source: bradbury2010
   type: scalar
   value: 2.0e-3
@@ -926,7 +926,7 @@ Np:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 626742bb-2e1d-558c-bcb3-872225c507ed
+    ID: 0dc7768b-4ae6-5dd6-bc67-70153471200e
 Pu:
 - source: bradbury2010
   type: scalar
@@ -950,7 +950,7 @@ Pu:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 50c717ef-2ce7-5d90-8a3e-69e662444a21
+    ID: 667738c3-fe69-5c73-b708-d4cda8d46cb1
 - source: bradbury2010
   type: scalar
   value: 5.5e-2
@@ -973,7 +973,7 @@ Pu:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: e264087e-6f3f-5100-8d9c-ef5baa0551d6
+    ID: 9c228a23-e065-5709-b2a9-543f5d2640ae
 - source: bradbury2010
   type: scalar
   value: 1.0e-3
@@ -996,7 +996,7 @@ Pu:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: f666765f-8afa-5504-9f1e-7ddba1148fb6
+    ID: 24f33f03-cac1-5473-9f72-1fe0f55a9a52
 Am:
 - source: bradbury2010
   type: scalar
@@ -1020,7 +1020,7 @@ Am:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: de4f8497-d154-5ea2-b8f0-14e997e6b540
+    ID: 6937e03a-595a-5032-8556-3fc4c458782a
 Ac:
 - source: bradbury2010
   type: scalar
@@ -1044,7 +1044,7 @@ Ac:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: 4c59c91d-ddce-58f4-a98c-e10a77670574
+    ID: 9b34a327-d9ac-5e75-8164-59d40e33457e
 Cm:
 - source: bradbury2010
   type: scalar
@@ -1068,4 +1068,4 @@ Cm:
     agency: [NAGRA]
     location: [Switzerland]
     simplified_lithology: [Limestone, Dolostone]
-    ID: d8f0c985-18d6-596f-8e97-58cfbc8bcf52
+    ID: cfbe5faa-b1e5-5982-96f1-c19434ae9ca0

@@ -85,6 +85,9 @@ def get_matching_default_df(nuclide, missing_rock_names):
 def find_missing_properties(property_df, lithologies):
     """Find missing properties in the property DataFrame.
 
+    A lithology is missing if none of the rows tagged with it has an ID. Rows without an ID are empty
+    entries; other rows of the same lithology are still data.
+
     Args:
         property_df (pd.DataFrame): DataFrame containing the properties to check
         lithologies (list): list of lithologies to look for default properties
@@ -96,17 +99,16 @@ def find_missing_properties(property_df, lithologies):
 
     if property_df.empty:
         return list(required_rock_names)
-    no_id_props = list(property_df.loc[property_df["ID"].isna()]["simplified_lithology"])
-    # drop the missing id properties from the original DataFrame
-    removed_missing_id_property_df = property_df[
-        ~property_df["simplified_lithology"].isin(no_id_props)
-    ]
 
-    # find the missing properties
+    # lithologies with at least one row of data
+    all_rocks = {
+        lithology
+        for row_lithologies in property_df.loc[property_df["ID"].notna(), "simplified_lithology"]
+        if isinstance(row_lithologies, list)
+        for lithology in row_lithologies
+    }
 
-    all_rocks = list({item for sublist in list(removed_missing_id_property_df["simplified_lithology"]) for item in sublist})
-
-    return list(required_rock_names - set(all_rocks))
+    return list(required_rock_names - all_rocks)
 
 def add_default_conservative_values(nuclide, props_to_load):
     """Function to add conservative estimates when no default data is available.
@@ -177,11 +179,8 @@ def add_default_df(property_df, lithologies, nuclide):
         ignore_index=True,
     )
 
-    no_id_props = list(property_df.loc[property_df["ID"].isna()]["rock_type"])
-    # drop the missing id properties from the original DataFrame
-    removed_missing_id_property_df = property_df[
-        ~property_df["rock_type"].isin(no_id_props)
-    ]
+    # drop only the rows without an ID (empty entries); other rows of the same rock type are data and stay
+    property_with_id_df = property_df[property_df["ID"].notna()]
 
     missing_prop_names = find_missing_properties(property_df, lithologies).copy()
 
@@ -210,7 +209,7 @@ def add_default_df(property_df, lithologies, nuclide):
     add_default_property_df = pd.concat(
         [
             df
-            for df in [removed_missing_id_property_df, matching_default_nuclide_df, add_missing_default_nuclide_df]
+            for df in [property_with_id_df, matching_default_nuclide_df, add_missing_default_nuclide_df]
             if not df.empty
         ],
         ignore_index=True,
